@@ -1,0 +1,6 @@
+{
+  "Name": "First_Test_process",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
